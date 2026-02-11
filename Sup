@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Special Surprise 💖</title>
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#ffb3c6,#ffd6e7);
+  font-family:cursive;
+  overflow:hidden;
+}
+
+/* Start Button */
+.startBtn{
+  padding:18px 40px;
+  font-size:22px;
+  background:#ff2e74;
+  color:white;
+  border:none;
+  border-radius:50px;
+  cursor:pointer;
+  box-shadow:0 6px 15px rgba(0,0,0,0.2);
+  animation:pulse 1.5s infinite;
+  font-weight:bold;
+}
+@keyframes pulse{50%{transform:scale(1.05);}}
+
+/* Envelope */
+.envelope{
+  display:none;
+  position:relative;
+  width:280px;
+  height:160px;
+  background:linear-gradient(to bottom, #ff4d88, #ff2e74);
+  border-radius:12px;
+  cursor:pointer;
+  box-shadow:0 8px 25px rgba(0,0,0,0.25);
+  text-align:center;
+  color:white;
+  font-weight:bold;
+  line-height:160px;
+}
+
+.envelope:before{
+  content:'For You 💌';
